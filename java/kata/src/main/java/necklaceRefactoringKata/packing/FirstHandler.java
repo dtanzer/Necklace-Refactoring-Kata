@@ -6,7 +6,7 @@ import necklaceRefactoringKata.jewellery.Necklace;
 import necklaceRefactoringKata.jewellery.PendantNecklace;
 
 public class FirstHandler {
-    public static void handle(Necklace item, JewelleryStorage storage) {
+    public void handle(Necklace item, JewelleryStorage storage) {
         if (item.stone == Jewel.Diamond) {
             storage.safe.add(item);
         } else if (!item.isHeavy()) {

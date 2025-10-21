@@ -11,7 +11,7 @@ import necklaceRefactoringKata.packing.FirstHandler;
 public class Packer {
 
     public static void packNecklace(Necklace item, JewelleryStorage storage) {
-        FirstHandler.handle(item, storage);
+        new FirstHandler().handle(item, storage);
     }
 
     public static void pack(Jewellery item, JewelleryStorage storage) {
