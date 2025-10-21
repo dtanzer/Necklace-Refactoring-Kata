@@ -6,6 +6,12 @@ import necklaceRefactoringKata.jewellery.Necklace;
 import necklaceRefactoringKata.jewellery.PendantNecklace;
 
 public class FirstHandler {
+    private final SecondHandler secondHandler;
+
+    public FirstHandler(SecondHandler secondHandler) {
+        this.secondHandler = secondHandler;
+    }
+
     public void handle(Necklace item, JewelleryStorage storage) {
         if (appliesTo(item)) {
             pack(item, storage);
