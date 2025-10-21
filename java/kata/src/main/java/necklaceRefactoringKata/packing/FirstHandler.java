@@ -15,8 +15,12 @@ public class FirstHandler {
         if (appliesTo(item)) {
             pack(item, storage);
         } else {
-            secondHandler.handleNext(item, storage);
+            handleNext(item, storage);
         }
+    }
+
+    private void handleNext(Necklace item, JewelleryStorage storage) {
+        secondHandler.handle(item, storage);
     }
 
     protected boolean appliesTo(Necklace item) {
