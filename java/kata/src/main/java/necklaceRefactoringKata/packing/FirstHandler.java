@@ -9,6 +9,8 @@ public class FirstHandler {
     public void handle(Necklace item, JewelleryStorage storage) {
         if (appliesTo(item)) {
             pack(item, storage);
+        } else {
+            handleNext(item, storage);
         }
     }
 
@@ -22,6 +24,9 @@ public class FirstHandler {
         } else {
             handleNonDiamonds(item, storage);
         }
+    }
+    private void handleNext(Necklace item, JewelleryStorage storage) {
+
     }
 
     private static void handleNonDiamonds(Necklace item, JewelleryStorage storage) {
