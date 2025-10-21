@@ -4,16 +4,16 @@ import necklaceRefactoringKata.JewelleryStorage;
 import necklaceRefactoringKata.jewellery.Jewel;
 import necklaceRefactoringKata.jewellery.Necklace;
 
-public class FirstHandler extends PackingResponsibilityHandler {
-    private final SecondHandler secondHandler;
+public class DiamondHandler extends PackingResponsibilityHandler {
+    private final PackingResponsibilityHandler next;
 
-    public FirstHandler(SecondHandler secondHandler) {
-        this.secondHandler = secondHandler;
+    public DiamondHandler(PackingResponsibilityHandler next) {
+        this.next = next;
     }
 
     @Override
     protected void handleNext(Necklace item, JewelleryStorage storage) {
-        secondHandler.handle(item, storage);
+        next.handle(item, storage);
     }
 
     @Override
