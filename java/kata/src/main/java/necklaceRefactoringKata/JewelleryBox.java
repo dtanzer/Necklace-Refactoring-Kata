@@ -16,4 +16,13 @@ public class JewelleryBox {
         this.topShelf = new ArrayList<>();
         this.mainSection = new ArrayList<>();
     }
+
+    @Override
+    public String toString() {
+        return "JewelleryBox{" +
+                "\n    ringCompartment=" + ringCompartment +
+                ",\n    topShelf=" + topShelf +
+                ",\n    mainSection=" + mainSection +
+                "\n  }";
+    }
 }

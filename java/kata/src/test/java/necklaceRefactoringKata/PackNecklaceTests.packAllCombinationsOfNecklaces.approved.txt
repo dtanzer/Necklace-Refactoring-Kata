@@ -1,0 +1,200 @@
+[Plain, Beads] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[Necklace{type=Beads, stone=Plain}],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Plain, Chain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Chain, stone=Plain}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Plain, Choker] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Choker, stone=Plain}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Plain, Pendant] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Pendant, stone=Plain}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Plain, LongChain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[Necklace{type=LongChain, stone=Plain}],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Diamond, Beads] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[Necklace{type=Beads, stone=Diamond}],
+  dresserTop=[]} 
+[Diamond, Chain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[Necklace{type=Chain, stone=Diamond}],
+  dresserTop=[]} 
+[Diamond, Choker] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[Necklace{type=Choker, stone=Diamond}],
+  dresserTop=[]} 
+[Diamond, Pendant] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[Necklace{type=Pendant, stone=Diamond}],
+  dresserTop=[]} 
+[Diamond, LongChain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[Necklace{type=LongChain, stone=Diamond}],
+  dresserTop=[]} 
+[Pearl, Beads] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[Necklace{type=Beads, stone=Pearl}],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Pearl, Chain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Chain, stone=Pearl}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Pearl, Choker] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Choker, stone=Pearl}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Pearl, Pendant] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Pendant, stone=Pearl}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Pearl, LongChain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[Necklace{type=LongChain, stone=Pearl}],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Amber, Beads] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[Necklace{type=Beads, stone=Amber}],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Amber, Chain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Chain, stone=Amber}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Amber, Choker] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Choker, stone=Amber}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Amber, Pendant] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[Necklace{type=Pendant, stone=Amber}],
+    mainSection=[]
+  },
+  tree=[],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 
+[Amber, LongChain] => JewelleryStorage{
+  box=JewelleryBox{
+    ringCompartment=[],
+    topShelf=[],
+    mainSection=[]
+  },
+  tree=[Necklace{type=LongChain, stone=Amber}],
+  travelRoll=[],
+  safe=[],
+  dresserTop=[]} 

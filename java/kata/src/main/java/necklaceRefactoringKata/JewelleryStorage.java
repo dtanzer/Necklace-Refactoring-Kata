@@ -24,4 +24,15 @@ public class JewelleryStorage {
     public boolean IsInTravelRoll(Jewellery item) {
         return this.travelRoll.contains(item);
     }
+
+    @Override
+    public String toString() {
+        return "JewelleryStorage{" +
+                "\n  box=" + box +
+                ",\n  tree=" + tree +
+                ",\n  travelRoll=" + travelRoll +
+                ",\n  safe=" + safe +
+                ",\n  dresserTop=" + dresserTop +
+                '}';
+    }
 }
