@@ -7,13 +7,19 @@ import necklaceRefactoringKata.jewellery.Jewellery;
 import necklaceRefactoringKata.jewellery.Necklace;
 import necklaceRefactoringKata.jewellery.PendantNecklace;
 import necklaceRefactoringKata.packing.DiamondHandler;
+import necklaceRefactoringKata.packing.OtherItemsHandler;
 import necklaceRefactoringKata.packing.NormalWeightItemHandler;
-import necklaceRefactoringKata.packing.ThirdHandler;
+import necklaceRefactoringKata.packing.PendantNecklaceHandler;
 
 public class Packer {
 
     public static void packNecklace(Necklace item, JewelleryStorage storage) {
-        new DiamondHandler(new NormalWeightItemHandler(new ThirdHandler())).handle(item, storage);
+        OtherItemsHandler otherItemsHandler = new OtherItemsHandler();
+        PendantNecklaceHandler pendantNecklaceHandler = new PendantNecklaceHandler(otherItemsHandler);
+        NormalWeightItemHandler normalWeightItemHandler = new NormalWeightItemHandler(pendantNecklaceHandler);
+        DiamondHandler diamondHandler = new DiamondHandler(normalWeightItemHandler);
+
+        diamondHandler.handle(item, storage);
     }
 
     public static void pack(Jewellery item, JewelleryStorage storage) {

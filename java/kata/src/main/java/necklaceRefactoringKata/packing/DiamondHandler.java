@@ -5,15 +5,9 @@ import necklaceRefactoringKata.jewellery.Jewel;
 import necklaceRefactoringKata.jewellery.Necklace;
 
 public class DiamondHandler extends PackingResponsibilityHandler {
-    private final PackingResponsibilityHandler next;
 
     public DiamondHandler(PackingResponsibilityHandler next) {
-        this.next = next;
-    }
-
-    @Override
-    protected void handleNext(Necklace item, JewelleryStorage storage) {
-        next.handle(item, storage);
+        super(next);
     }
 
     @Override
