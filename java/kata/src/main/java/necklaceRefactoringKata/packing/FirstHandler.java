@@ -19,13 +19,15 @@ public class FirstHandler {
     private static void pack(Necklace item, JewelleryStorage storage) {
         if (item.stone == Jewel.Diamond) {
             storage.safe.add(item);
-        } else if (!item.isHeavy()) {
-            storage.box.topShelf.add(item);
-        } else if (item instanceof PendantNecklace pendantNecklace) {
-            storage.tree.add(pendantNecklace.chain);
-            storage.box.topShelf.add(pendantNecklace.pendant);
         } else {
-            storage.tree.add(item);
+            if (!item.isHeavy()) {
+                storage.box.topShelf.add(item);
+            } else if (item instanceof PendantNecklace pendantNecklace) {
+                storage.tree.add(pendantNecklace.chain);
+                storage.box.topShelf.add(pendantNecklace.pendant);
+            } else {
+                storage.tree.add(item);
+            }
         }
     }
 }
