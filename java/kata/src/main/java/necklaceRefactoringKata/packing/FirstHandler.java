@@ -15,7 +15,7 @@ public class FirstHandler {
     }
 
     private static boolean appliesTo(Necklace item) {
-        return true;
+        return item.stone == Jewel.Diamond;
     }
 
     private static void pack(Necklace item, JewelleryStorage storage) {
