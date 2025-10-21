@@ -1,4 +1,21 @@
 package necklaceRefactoringKata.packing;
 
+import necklaceRefactoringKata.JewelleryStorage;
+import necklaceRefactoringKata.jewellery.Jewel;
+import necklaceRefactoringKata.jewellery.Necklace;
+import necklaceRefactoringKata.jewellery.PendantNecklace;
+
 public class FirstHandler {
+    public static void handle(Necklace item, JewelleryStorage storage) {
+        if (item.stone == Jewel.Diamond) {
+            storage.safe.add(item);
+        } else if (!item.isHeavy()) {
+            storage.box.topShelf.add(item);
+        } else if (item instanceof PendantNecklace pendantNecklace) {
+            storage.tree.add(pendantNecklace.chain);
+            storage.box.topShelf.add(pendantNecklace.pendant);
+        } else {
+            storage.tree.add(item);
+        }
+    }
 }

@@ -6,24 +6,12 @@ import necklaceRefactoringKata.jewellery.Jewel;
 import necklaceRefactoringKata.jewellery.Jewellery;
 import necklaceRefactoringKata.jewellery.Necklace;
 import necklaceRefactoringKata.jewellery.PendantNecklace;
+import necklaceRefactoringKata.packing.FirstHandler;
 
 public class Packer {
 
     public static void packNecklace(Necklace item, JewelleryStorage storage) {
-        handle(item, storage);
-    }
-
-    private static void handle(Necklace item, JewelleryStorage storage) {
-        if (item.stone == Jewel.Diamond) {
-            storage.safe.add(item);
-        } else if (!item.isHeavy()) {
-            storage.box.topShelf.add(item);
-        } else if (item instanceof PendantNecklace pendantNecklace) {
-            storage.tree.add(pendantNecklace.chain);
-            storage.box.topShelf.add(pendantNecklace.pendant);
-        } else {
-            storage.tree.add(item);
-        }
+        FirstHandler.handle(item, storage);
     }
 
     public static void pack(Jewellery item, JewelleryStorage storage) {
