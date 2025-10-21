@@ -10,6 +10,10 @@ import necklaceRefactoringKata.jewellery.PendantNecklace;
 public class Packer {
 
     public static void packNecklace(Necklace item, JewelleryStorage storage) {
+        handle(item, storage);
+    }
+
+    private static void handle(Necklace item, JewelleryStorage storage) {
         if (item.stone == Jewel.Diamond) {
             storage.safe.add(item);
         } else if (!item.isHeavy()) {
