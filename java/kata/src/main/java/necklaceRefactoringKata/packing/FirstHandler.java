@@ -19,18 +19,10 @@ public class FirstHandler {
     }
 
     private static void pack(Necklace item, JewelleryStorage storage) {
-        if (item.stone == Jewel.Diamond) {
-            storage.safe.add(item);
-        } else {
-            handleNonDiamonds(item, storage);
-        }
+        storage.safe.add(item);
     }
     private void handleNext(Necklace item, JewelleryStorage storage) {
-        if (item.stone == Jewel.Diamond) {
-            storage.safe.add(item);
-        } else {
-            handleNonDiamonds(item, storage);
-        }
+        handleNonDiamonds(item, storage);
     }
 
     private static void handleNonDiamonds(Necklace item, JewelleryStorage storage) {
