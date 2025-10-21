@@ -4,21 +4,16 @@ import necklaceRefactoringKata.JewelleryStorage;
 import necklaceRefactoringKata.jewellery.Necklace;
 import necklaceRefactoringKata.jewellery.PendantNecklace;
 
-public class SecondHandler {
-    void handle(Necklace item, JewelleryStorage storage) {
-        if(appliesTo(item)) {
-            pack(item, storage);
-        } else {
-            handleNext(item, storage);
-        }
-    }
-
+public class SecondHandler extends PackingResponsibilityHandler {
+    @Override
     protected boolean appliesTo(Necklace item) {
         return !item.isHeavy();
     }
+    @Override
     protected void pack(Necklace item, JewelleryStorage storage) {
         storage.box.topShelf.add(item);
     }
+    @Override
     protected void handleNext(Necklace item, JewelleryStorage storage) {
         handleHeavyItems(item, storage);
     }
