@@ -19,11 +19,11 @@ public class FirstHandler {
         }
     }
 
-    private static boolean appliesTo(Necklace item) {
+    protected boolean appliesTo(Necklace item) {
         return item.stone == Jewel.Diamond;
     }
 
-    private static void pack(Necklace item, JewelleryStorage storage) {
+    protected void pack(Necklace item, JewelleryStorage storage) {
         storage.safe.add(item);
     }
 }
