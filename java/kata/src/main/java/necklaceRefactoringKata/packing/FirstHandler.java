@@ -7,9 +7,13 @@ import necklaceRefactoringKata.jewellery.PendantNecklace;
 
 public class FirstHandler {
     public void handle(Necklace item, JewelleryStorage storage) {
-        if (true) {
+        if (appliesTo(item)) {
             pack(item, storage);
         }
+    }
+
+    private static boolean appliesTo(Necklace item) {
+        return true;
     }
 
     private static void pack(Necklace item, JewelleryStorage storage) {
